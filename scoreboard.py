@@ -1,5 +1,5 @@
 from turtle import Turtle
-FILE_PATH="../../OneDrive/Desktop/data.txt"
+FILE_PATH="data.txt"
 
 class ScoreBoard(Turtle):
     def __init__(self):
