@@ -13,6 +13,7 @@ class Snake:
                 self.add_body_part((x,y))
                 self.snake_body[0].color("red")
                 x -= 20
+            self.head=self.snake_body[0]
 
     def add_body_part(self,position):
         snake_body_part = Turtle("square")
@@ -46,3 +47,9 @@ class Snake:
     def right(self):
         if self.head.heading() != 180:
             self.head.setheading(0)
+
+    def reset_snake(self):
+        for part in self.snake_body:
+            part.hideturtle()
+        self.snake_body.clear()
+        self.create_snake()

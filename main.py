@@ -31,11 +31,10 @@ while game_on:
         scoreboard.score+=1
         scoreboard.write_score()
     if snake.head.xcor()<-280 or snake.head.xcor()>280 or snake.head.ycor()<-280 or snake.head.ycor()>280:
-        scoreboard.game_over()
-        game_on=False
+        scoreboard.reset_scoreboard()
+        snake.reset_snake()
     for body_part in snake.snake_body[1:]:
             if snake.head.distance(body_part)<10:
-                scoreboard.game_over()
-                game_on=False
-
+                scoreboard.reset_scoreboard()
+                snake.reset_snake()
 screen.exitonclick()
